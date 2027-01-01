@@ -50,3 +50,8 @@ Prototype development and testing.
 **Project Type:** Arduino-Based Safety System
 
 **Domain:** Engineering / Internet of Things (IoT)
+## 10. Circuit Diagram
+
+The following diagram illustrates the Arduino Nano, IR sensors, LEDs and buzzer connections used in the project.
+
+![Smart Blind-Turn Circuit Diagram](circuit-diagram.png)
