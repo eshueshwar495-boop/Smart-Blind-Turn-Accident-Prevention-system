@@ -48,10 +48,28 @@ Accidents can occur at blind turns because drivers cannot see vehicles approachi
 Prototype development and testing.
 
 **Project Type:** Arduino-Based Safety System
+## 9. Project Details
 
-**Domain:** Engineering / Internet of Things (IoT)
+- **Project Name:** Smart Blind-Turn Accident Prevention System
+- **Technology:** Arduino and IoT
+- **Controller:** Arduino Nano
+- **Project Domain:** Road Safety
+- **Status:** Prototype Development
+
 ## 10. Circuit Diagram
 
-The following diagram illustrates the Arduino Nano, IR sensors, LEDs and buzzer connections used in the project.
+The circuit diagram illustrates the connections between the Arduino Nano, IR sensors, LEDs and buzzer.
 
-![Smart Blind-Turn Circuit Diagram](circuit-diagram.png)
+![Circuit Diagram](circuit-diagram.png)
+
+## 11. Project Image
+
+![Working Model](esh.jpeg)
+
+## 12. Future Scope
+
+- Wireless vehicle detection.
+- Improved sensor accuracy.
+- Real-time warning system.
+- Application on actual road models.
+**Domain:** Engineering / Internet of Things (IoT)
