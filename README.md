@@ -73,3 +73,9 @@ The circuit diagram illustrates the connections between the Arduino Nano, IR sen
 - Real-time warning system.
 - Application on actual road models.
 **Domain:** Engineering / Internet of Things (IoT)
+## 13. Project Demonstration Video
+
+Watch the explanation and demonstration of our Smart Blind-Turn Accident Prevention System.
+
+[▶ Watch Project Explanation Video on YouTube](https://youtu.be/-PnOjMrEG3o)
+
